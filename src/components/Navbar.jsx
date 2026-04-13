@@ -133,8 +133,8 @@ function Navbar({ title, mode, toggleMode }) {
                                         { path: '/Health', name: 'Health' },
                                         { path: '/Sports', name: 'Sports' },
                                         { path: '/Science', name: 'Science' },
-                                        { path: '/Entertainment', name: 'Entertainment' },
-                                        { path: '/General', name: 'General' }
+                                      
+                                        
                                     ].map((category) => (
                                         <li key={category.path}>
                                             <Link 
